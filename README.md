@@ -1,6 +1,3 @@
-# PayFlow MX
-
-## Arquitectura
 
 - **Microservicio**: Node.js + Express
 - **Métricas**: LGTM
@@ -20,15 +17,9 @@ payflow-project/
 └── tests/            # Pruebas de carga (k6)
 ```
 
-## Endpoints
-
-- `GET /health` - Health check
-- `GET /ready` - Readiness check
-- `POST /api/v1/validate` - Validar transacción
-- `GET /metrics` - Métricas Prometheus
-
 ## SLO/SLA
 
 - **Disponibilidad**: 99.5% mensual
 - **Latencia p95**: < 300ms
 - **Tasa de error**: < 1%
+

@@ -1,21 +1,21 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: transaction-validator-blue
+  name: demo
   namespace: payflow
   labels:
-    app: transaction-validator
+    app: ProyectoFin
     version: blue
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: transaction-validator
+      app: ProyectoFin
       version: blue
   template:
     metadata:
       labels:
-        app: transaction-validator
+        app: ProyectoFin
         version: blue
       annotations:
         prometheus.io/scrape: "true"
@@ -23,8 +23,8 @@ spec:
         prometheus.io/path: "/metrics"
     spec:
       containers:
-      - name: transaction-validator
-        image: transaction-validator:v1.0.0
+      - name: ProyectoFin
+        image: demo:v1.0.0
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 3000

@@ -5,8 +5,8 @@
 
 set -e
 
-NAMESPACE="payflow"
-SERVICE_NAME="transaction-validator-service"
+NAMESPACE="demo"
+SERVICE_NAME="demo-service"
 
 echo "Iniciando rollback..."
 

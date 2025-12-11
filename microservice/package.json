@@ -1,5 +1,5 @@
 {
-  "name": "transaction-validator",
+  "name": "demo",
   "version": "1.0.0",
   "description": "Microservicio de validación de transacciones - PayFlow MX",
   "main": "src/server.js",
